@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lark CLI First"
+  short_description: "Use lark-cli before browser tools."
+  default_prompt: "Use lark-cli first for Lark/Feishu docs, wiki, Base, Drive, and larkoffice.com links."
